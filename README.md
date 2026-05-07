@@ -2,6 +2,8 @@
 
 CodeCraftHub is a lightweight learning management platform for developers. It provides a simple web interface and REST API for tracking courses, descriptions, target completion dates, progress status, and course history. All course data is stored locally in a JSON file, so there is no database setup required.
 
+![alt text](dashboard.png)
+
 ## Getting started
 
 1. Install dependencies:
